@@ -1,0 +1,15 @@
+{
+  "name": "tellura-ib-web",
+  "version": "3.8.2",
+  "private": true,
+  "description": "Front web do Internet Banking da Tellura (fictício, demonstração do CTEM)",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "axios": "0.21.0",
+    "jquery": "3.4.1",
+    "lodash": "4.17.15",
+    "node-forge": "0.10.0"
+  }
+}
